@@ -2,7 +2,7 @@
 
 ***
 
-##   1.1  principle
+##   1.1  Principle
 
 ![image](https://github.com/user-attachments/assets/e7aa8813-6aa9-4f17-9fd5-dea4505ac968)
 
@@ -23,9 +23,9 @@
 
 ## 1.2 Control Principle:
 
-### 1.2.1 MAN Mode:
+### 1.2.1 Man Mode:
 Operates based on ON/OFF commands from the BMS control interface.
-### 1.2.2 AUTO Mode: 
+### 1.2.2 Auto Mode: 
 Operates based on the schedule set by the BMS.
 * When a start command is issued → DDC (Direct Digital Controller) calls for the AHU fan to start.
 * When the room humidity > set humidity value +5%, the AHU operates in dehumidification mode.
@@ -40,10 +40,11 @@ Operates based on the schedule set by the BMS.
 
 * The chilled water valve is controlled to maintain the coil temperature at the setpoint (Temp Coil Setpoint) provided by the operator.
 * The hot water valve is controlled to maintain the room temperature at the set value.
+## 1.3 Principle of  Air SupplyFan
 
 ***
 # Chap2. Fan Coil Unit!
-## 2.1  principle
+## 2.1  Principle
 
 ![image](https://github.com/user-attachments/assets/9daf4c3d-d865-4f79-aef1-15fbeed68fbf)
 
@@ -51,14 +52,14 @@ Operates based on the schedule set by the BMS.
 
 ![image](https://github.com/user-attachments/assets/6e66a3da-818e-4a5d-9cf8-19ad4f7105b4)
 
-figure 2.2 listPoint
+figure 2.2 ListPoint
 
 ## 2.2 Control Principle:
 
 The FCUs are controlled via thermostats installed in the rooms, with three thermostats controlling three rooms.
 The FCUs in each room are connected to the control system via Modbus communication, with monitoring of their on/offline status. Users cannot control the system directly from the thermostats.
 ### 2.1.1 MAN Mode:
- The FCUs in each room are operated based on ON/OFF commands from the BMS control interface, allowing users to set the desired temperature.
+The FCUs in each room are operated based on ON/OFF commands from the BMS control interface, allowing users to set the desired temperature.
 ### 2.1.2 AUTO Mode:
  The fan speed is adjusted based on the set temperature and the room temperature.
 When a start command is issued, the thermostat of each FCU will operate the fan at the corresponding speed (LOW/MED/HIGH) according to the set FAN MODE (LOW/MED/HIGH/AUTO).
