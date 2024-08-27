@@ -1,8 +1,8 @@
-# Welcome to the BMS-for-AHU wiki!
+# Chap1. Welcome to the BMS-for-AHU wiki!
 
 ***
 
-##   1. Air Handling Unit
+##   1.1 Air Handling Unit
 
 ![image](https://github.com/user-attachments/assets/e7aa8813-6aa9-4f17-9fd5-dea4505ac968)
 _. figure 1.1 principle_
