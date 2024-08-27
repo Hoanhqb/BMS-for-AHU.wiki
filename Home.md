@@ -77,7 +77,8 @@ The FCUs in each room are operated based on ON/OFF commands from the BMS control
 * The fan speed is adjusted based on the set temperature and the room temperature.
 * When a start command is issued, the thermostat of each FCU will operate the fan at the corresponding speed (LOW/MED/HIGH) according to the set FAN MODE (LOW/MED/HIGH/AUTO).
 * When a start command is issued, each FCU thermostat controls the chilled water valve to maintain the room temperature (through the thermostat's internal sensor) at the set point.
-Chapter3. Chiller System
+
+# Chapter3. Chiller System
 
 ![image](https://github.com/user-attachments/assets/ccfbf9ab-03d4-4821-a191-34cfa5885117)
 
