@@ -51,6 +51,10 @@ Operates based on the schedule set by the BMS.
 * The hot water valve is controlled to maintain the room temperature at the set value.
 ## 1.3 Principle of  Air SupplyFan
 
+* When a start command is issued → DDC (Direct Digital Controller) calls for the FFU fan to start.
+* When a stop command is issued → the FFU fan stops.
+* Alarm → triggers a fault alarm on the screen.
+
 ***
 # Chap2. Fan Coil Unit!
 ## 2.1  Principle
