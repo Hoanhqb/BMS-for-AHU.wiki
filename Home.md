@@ -6,11 +6,20 @@
 
 ![image](https://github.com/user-attachments/assets/e7aa8813-6aa9-4f17-9fd5-dea4505ac968)
 
-                        figure 1.1 principle
-
+                         figure 1.1 principle of AHU
+ 
 ![image](https://github.com/user-attachments/assets/9cf48108-e37f-4839-904e-1ca2521f9066)
 
                          figure 1.2 Point list AHU
+
+![image](https://github.com/user-attachments/assets/9db7c3f3-ae91-4b8b-b86f-1d8e1b07aeb2)
+
+                         figure 1.3 principle of SAF
+
+![image](https://github.com/user-attachments/assets/c7a60038-6599-4f4a-81b1-98481db8b03f)
+
+                         figure 1.4 Point list of SAF
+
 
 
 * 1. Fan: Provides air flow through the system.
