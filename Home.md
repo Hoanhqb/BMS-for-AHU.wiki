@@ -5,9 +5,12 @@
 ##   1.1 Air Handling Unit
 
 ![image](https://github.com/user-attachments/assets/e7aa8813-6aa9-4f17-9fd5-dea4505ac968)
-_. figure 1.1 principle_
+
+ figure 1.1 principle
+
 ![image](https://github.com/user-attachments/assets/9cf48108-e37f-4839-904e-1ca2521f9066)
-_. figure 1.2 Point list AHU_
+
+ figure 1.2 Point list AHU
 
 
 * 1. Fan: Provides air flow through the system.
