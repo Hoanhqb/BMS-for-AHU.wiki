@@ -2,7 +2,7 @@
 
 ***
 
-##   1.1 Air Handling Unit
+##   1.1  principle
 
 ![image](https://github.com/user-attachments/assets/e7aa8813-6aa9-4f17-9fd5-dea4505ac968)
 
@@ -43,7 +43,7 @@ Operates based on the schedule set by the BMS.
 
 ***
 # Chap2. Fan Coil Unit!
-## 2.1 Fan Coil Unit
+## 2.1  principle
 
 ![image](https://github.com/user-attachments/assets/9daf4c3d-d865-4f79-aef1-15fbeed68fbf)
 
