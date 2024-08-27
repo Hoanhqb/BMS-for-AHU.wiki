@@ -20,23 +20,22 @@ _. figure 1.2 Point list AHU_
 
 ## 1.2 Control Principle:
 
-MAN Mode:
- Operates based on ON/OFF commands from the BMS control interface.
-AUTO Mode: 
+### MAN Mode:
+Operates based on ON/OFF commands from the BMS control interface.
+### AUTO Mode: 
 Operates based on the schedule set by the BMS.
-When a start command is issued → DDC (Direct Digital Controller) calls for the AHU fan to start.
-When the room humidity > set humidity value +5%, the AHU operates in dehumidification mode.
-When the room humidity < set humidity value -5%, the AHU operates in maintenance mode.
-When a stop command is issued → close the chilled water valve and the hot water valve → DDC calls to stop the AHU fan → AHU fan stops.
-AHU fan fault → close the chilled water valve and the hot water valve → stop the AHU and send a fault alarm to the BMS.
-Filter Alarm → triggers an ALARM on the BMS.
-Dehumidification Mode:
+* When a start command is issued → DDC (Direct Digital Controller) calls for the AHU fan to start.
+* When the room humidity > set humidity value +5%, the AHU operates in dehumidification mode.
+* When the room humidity < set humidity value -5%, the AHU operates in maintenance mode.
+* When a stop command is issued → close the chilled water valve and the hot water valve → DDC calls to stop the AHU fan → AHU fan stops.
+* AHU fan fault → close the chilled water valve and the hot water valve → stop the AHU and send a fault alarm to the BMS.
+* Filter Alarm → triggers an ALARM on the BMS.
+### Dehumidification Mode:
+* The chilled water valve is controlled to maintain the coil temperature at the dew point (calculated from the room temperature and humidity).
+* The hot water valve is controlled to maintain the room temperature at the set value.
+* Temperature Maintenance Mode:
 
-The chilled water valve is controlled to maintain the coil temperature at the dew point (calculated from the room temperature and humidity).
-The hot water valve is controlled to maintain the room temperature at the set value.
-Temperature Maintenance Mode:
-
-The chilled water valve is controlled to maintain the coil temperature at the setpoint (Temp Coil Setpoint) provided by the operator.
-The hot water valve is controlled to maintain the room temperature at the set value.
+* The chilled water valve is controlled to maintain the coil temperature at the setpoint (Temp Coil Setpoint) provided by the operator.
+* The hot water valve is controlled to maintain the room temperature at the set value.
 
 ***
