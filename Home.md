@@ -53,7 +53,7 @@ Operates based on the schedule set by the BMS.
 
 figure 2.2 listPoint
 
-##2.2 Control Principle:
+## 2.2 Control Principle:
 
 The FCUs are controlled via thermostats installed in the rooms, with three thermostats controlling three rooms.
 The FCUs in each room are connected to the control system via Modbus communication, with monitoring of their on/offline status. Users cannot control the system directly from the thermostats.
