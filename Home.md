@@ -42,3 +42,13 @@ Operates based on the schedule set by the BMS.
 * The hot water valve is controlled to maintain the room temperature at the set value.
 
 ***
+# Chap2. Fan Coil Unit!
+## 2.1 Fan Coil Unit
+
+![image](https://github.com/user-attachments/assets/9daf4c3d-d865-4f79-aef1-15fbeed68fbf)
+
+  figure 2.1 principle
+
+![image](https://github.com/user-attachments/assets/6e66a3da-818e-4a5d-9cf8-19ad4f7105b4)
+
+figure 2.2 listPoint
