@@ -58,9 +58,9 @@ figure 2.2 ListPoint
 
 The FCUs are controlled via thermostats installed in the rooms, with three thermostats controlling three rooms.
 The FCUs in each room are connected to the control system via Modbus communication, with monitoring of their on/offline status. Users cannot control the system directly from the thermostats.
-### 2.1.1 MAN Mode:
+### 2.1.1 Man Mode:
 The FCUs in each room are operated based on ON/OFF commands from the BMS control interface, allowing users to set the desired temperature.
-### 2.1.2 AUTO Mode:
+### 2.1.2 Auto Mode:
  The fan speed is adjusted based on the set temperature and the room temperature.
 When a start command is issued, the thermostat of each FCU will operate the fan at the corresponding speed (LOW/MED/HIGH) according to the set FAN MODE (LOW/MED/HIGH/AUTO).
 When a start command is issued, each FCU thermostat controls the chilled water valve to maintain the room temperature (through the thermostat's internal sensor) at the set point.
